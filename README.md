@@ -98,3 +98,15 @@ My public graduation project repository — telecom / network engineering projec
 </p>
 
 <p align="center">⭐ Thanks for visiting my profile!</p>
+
+
+---
+
+## 💼 Current Title & Languages
+
+- 👨‍💻 **Name:** Nawaf Mohammed AlSaad
+- 📡 **Current title:** Telecommunications & Network Engineer — Networking & Infrastructure | Fiber Optics | 5G | Protection & Smart Surveillance Systems | CCNA Skills | Python | Linux
+- 🏢 **Company:** Hyoon Security Systems
+- 🎓 **Education:** Bachelor's degree in Telecommunications — Technical and Vocational Training Corporation (TVTC)
+- 🌍 **Languages:** Arabic (native) • English (professional)
+- 🔗 **LinkedIn:** [NAWAF MOHAMMED ALSaad](https://www.linkedin.com/in/nawaf-mohammed-alsaad-%F0%9F%87%B8%F0%9F%87%A6-52760629b/)
